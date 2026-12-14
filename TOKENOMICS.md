@@ -1,5 +1,7 @@
 # RFT Tokenomics
 
+> Documentation clarification: December 14, 2026. Project-disclosed figures and campaign rules remain unchanged.
+
 > Source: RIFT Network’s published Whitepaper v1.0 (November 2026), supplied project snapshot. Statements about audit results, treasury balances, on-chain status and future execution are project disclosures, not independently verified here. See [Risk Disclosure](https://riftapp.click/risks/).
 
 ## 04 — The RFT Token
@@ -15,7 +17,7 @@ RFT is an independently audited, non-inflationary TON Jetton token with permanen
 | Total Supply | **1,000,000,000 RFT** (Fixed) |
 | Decimals | 9 |
 | Minting Status | Permanently Disabled |
-| Security Audit | Passed · 0 Vulnerabilities Reported |
+| Security Audit | Reported passed · See audit evidence status |
 | Jetton Master | [View Contract on TON Viewer](https://tonviewer.com/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H) `EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H` |
 
 ## 05 — Token Allocation & Financial Budget
@@ -44,7 +46,7 @@ The remaining 150,000,000 RFT (15%) is reserved for ecosystem staking rewards, s
 
 ### 5.1 Financial & Liquidity Budget (2,000,000 TON)
 
-RIFT is backed by a structured 2,000,000 TON treasury engineered to ensure deep liquidity, smooth exchange onboarding, and long-term market strength:
+RIFT Network reports a structured 2,000,000 TON treasury budget designed to support liquidity, exchange onboarding and long-term ecosystem development:
 
 * **Initial Liquidity (AMM):** 800,000 TON deployed directly into decentralized liquidity pools at TGE.
 * **Market Defense Reserve:** 560,000 TON dedicated to market stability, buyback support, and volatility protection.

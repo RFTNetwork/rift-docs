@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+> Documentation clarification: December 14, 2026. Project-disclosed figures and campaign rules remain unchanged.
+
 > Source: [Official FAQ](https://riftapp.click/faq/) in the supplied project snapshot. Answers reproduce the project’s published statements; audit, treasury, supply and execution claims have not been independently verified. Eligibility and token outcomes are subject to [Risk Disclosure](https://riftapp.click/risks/).
 
 ## What is RIFT Network?
@@ -8,7 +10,7 @@ RIFT Network is a next-generation, participation-driven ecosystem on The Open Ne
 
 ## How do I start earning RFT?
 
-Launch the official RIFT Mini App on Telegram, verify your account, and start daily mining, completing partner missions, and inviting friends. Every action directly boosts your guaranteed share of the 700M RFT airdrop.
+Launch the official RIFT Mini App on Telegram, verify your account, and start daily mining, completing partner missions, and inviting friends. Eligible activity contributes to your allocation score for the 700M RFT community airdrop.
 
 ## Do I need a TON wallet?
 
@@ -32,11 +34,11 @@ Verified users claim their RFT tokens directly to their connected TON wallet thr
 
 ## Is the RFT supply fixed?
 
-Yes. The total supply is permanently locked at 1,000,000,000 RFT, with 700,000,000 RFT (70%) reserved for the community. Minting authority is irrevocably revoked on-chain and publicly verifiable on TON Viewer.
+The total supply is reported as permanently locked at 1,000,000,000 RFT, with 700,000,000 RFT (70%) reserved for the community. Minting authority is irrevocably revoked on-chain and publicly verifiable on TON Viewer.
 
 ## Is the RFT smart contract audited?
 
-Yes. The RFT Jetton smart contract has passed comprehensive independent security auditing with zero critical vulnerabilities. Ownership is renounced, minting is permanently disabled, and the verified contract is publicly inspectable on TON Viewer.
+RIFT Network reports that the RFT Jetton contract passed an independent security audit. An auditor-issued report, its scope and findings are not linked here. See the security audit documentation for the current evidence status. The project reports that minting is disabled; current contract parameters can be inspected on TON Viewer.
 
 ## How much is the anti-bot verification fee?
 

@@ -1,94 +1,48 @@
-
 <div align="center">
-
 <img src="https://github.com/RFTNetwork.png?size=200" width="100" alt="RIFT Network" />
 
 # RIFT Network — Official Documentation
 
 **Technical Documentation & Ecosystem Resources**
 
-[![Official](https://img.shields.io/badge/RIFT-Official-D4AF37?style=for-the-badge)](https://riftapp.click)
-[![Blockchain](https://img.shields.io/badge/Blockchain-TON-0098EA?style=for-the-badge)](https://ton.org)
-[![Token](https://img.shields.io/badge/Token-RFT-D4AF37?style=for-the-badge)](https://riftapp.click)
-
+[Official Website](https://riftapp.click) · [Launch RIFT](https://t.me/RFTminerbot/rift) · [GitHub Organization](https://github.com/RFTNetwork)
 </div>
-
----
-
-## Overview
-
-Welcome to the official documentation repository of RIFT Network, a community-driven digital ecosystem built on The Open Network (TON).
-
-This repository provides public documentation covering the RIFT ecosystem, token economics, community airdrop, digital identity, and development roadmap.
 
 ## Documentation
 
-| Resource | Official Documentation |
-| :--- | :--- |
-| Whitepaper | [Read Whitepaper](https://riftapp.click/whitepaper/) |
-| Roadmap | [View Roadmap](https://riftapp.click/roadmap/) |
-| Tokenomics | [Token Allocation](https://riftapp.click/#tokenomics) |
-| FAQ | [Help Center](https://riftapp.click/faq/) |
-| Distribution Explorer | [Open Explorer](https://riftapp.click/audit/) |
-| Passport | [Passport Verification](https://riftapp.click/passport/verify/) |
-| Terms of Service | [Read Terms](https://riftapp.click/terms/) |
-| Privacy Policy | [Read Policy](https://riftapp.click/privacy/) |
-| Risk Disclosure | [Read Disclosure](https://riftapp.click/risks/) |
+| Resource | GitHub | Official website |
+| --- | --- | --- |
+| Whitepaper | [WHITEPAPER.md](WHITEPAPER.md) | [Whitepaper](https://riftapp.click/whitepaper/) |
+| Roadmap | [ROADMAP.md](ROADMAP.md) | [Roadmap](https://riftapp.click/roadmap/) |
+| Tokenomics | [TOKENOMICS.md](TOKENOMICS.md) | [Tokenomics](https://riftapp.click/#tokenomics) |
+| Airdrop | [AIRDROP.md](AIRDROP.md) | [Whitepaper](https://riftapp.click/whitepaper/) |
+| FAQ | [FAQ.md](FAQ.md) | [FAQ](https://riftapp.click/faq/) |
+| Ecosystem | [ECOSYSTEM.md](ECOSYSTEM.md) | [Home](https://riftapp.click/) |
+| Changelog | [CHANGELOG.md](CHANGELOG.md) | — |
 
-## RFT Token Overview
+## RFT overview
 
-| Specification | Details |
-| :--- | :--- |
-| Token | RFT |
-| Network | TON |
-| Standard | Jetton |
-| Published Total Supply | 1,000,000,000 RFT |
-| Community Allocation | 700,000,000 RFT |
-| Community Share | 70% |
-| Planned TGE | February 21, 2027 (UTC) |
+- Network: TON; standard: Jetton; symbol: RFT.
+- Published total supply: 1,000,000,000 RFT.
+- Community allocation: 700,000,000 RFT (70%).
+- Planned TGE: February 21, 2027 (UTC).
 
-For current information, refer to the official website and on-chain records.
+## Technical resources
 
-## Repository Scope
+- [Token specifications](https://github.com/RFTNetwork/rft-token)
+- [Security and audit evidence](https://github.com/RFTNetwork/rift-security/blob/main/AUDIT.md)
+- [Passport SDK](https://github.com/RFTNetwork/rift-passport-sdk) — public preview; commercial and production use require prior written authorization.
+- [Distribution documentation](https://github.com/RFTNetwork/rift-distribution)
+- [Distribution Explorer](https://riftapp.click/audit/) and [Passport Verification](https://riftapp.click/passport/verify/)
 
-This repository is intended for public ecosystem documentation.
+## Documentation integrity
 
-It does not contain:
+Project-published audit and treasury statements are distinct from independently verified evidence. A distribution proof is not an independent smart contract security audit. Future milestones are planned, and eligibility and allocation follow official campaign rules. This public repository excludes proprietary application code, production credentials and private user information.
 
-- Proprietary application source code
-- Production infrastructure
-- Internal security mechanisms
-- Private user information
-- Administrative systems
-- Confidential credentials
+## Legal and official channels
 
-## Documentation Integrity
+[Terms](https://riftapp.click/terms/) · [Privacy](https://riftapp.click/privacy/) · [Risk Disclosure](https://riftapp.click/risks/)
 
-Official documentation is maintained through verified RIFT Network channels.
+[Telegram](https://t.me/RFTminer) · [Community](https://t.me/RFTOfficialChat) · [X](https://x.com/RFT_Official) · [YouTube](https://www.youtube.com/@RFTNetwork) · [Support](https://t.me/RFTSupport_bot)
 
-Future milestones are development targets. Distribution verification is distinct from independent smart contract security auditing.
-
-## Official Channels
-
-- [Website](https://riftapp.click)
-- [Telegram Channel](https://t.me/RFTminer)
-- [Telegram Mini App](https://t.me/RFTminerbot/rift)
-- [Community](https://t.me/RFTOfficialChat)
-- [X / Twitter](https://x.com/RFT_Official)
-- [YouTube](https://www.youtube.com/@RFTNetwork)
-- [Support](https://t.me/RFTSupport_bot)
-
-## Copyright
-
-Copyright © 2026 RIFT Network.
-All rights reserved.
-
----
-
-<div align="center">
-
-**RIFT NETWORK**
-
-Your Activity. Real Rewards. The Future of RFT.
-
-</div>
+Copyright © 2026 RIFT Network. All rights reserved. See [NOTICE.md](NOTICE.md).
